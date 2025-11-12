@@ -1,1 +1,1 @@
-# calculadora
+Neste projeto, partimos de um modelo base e realizamos modificações conforme nossas preferências, de modo a refletir melhor nossa personalidade e torná-lo mais alinhado ao nosso estilo. Essa atividade foi desenvolvida como parte de um projeto do curso técnico em Informática.
